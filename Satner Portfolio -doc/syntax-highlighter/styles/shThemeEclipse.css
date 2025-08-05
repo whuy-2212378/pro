@@ -1,0 +1,88 @@
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.pptm</appv:Name>
+				</appv:FileExtension>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.pptx</appv:Name>
+				</appv:FileExtension>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.rels</appv:Name>
+					<appv:ProgId>xmlfile</appv:ProgId>
+				</appv:FileExtension>
+				<appv:ProgId>
+					<appv:Name>xmlfile</appv:Name>
+					<appv:DefaultIcon>"%1"</appv:DefaultIcon>
+					<appv:ShellCommands>
+						<appv:DefaultCommand>open</appv:DefaultCommand>
+						<appv:ShellCommand>
+							<appv:ApplicationId>shared</appv:ApplicationId>
+							<appv:Name>edit</appv:Name>
+							<appv:CommandLine>"[{ProgramFilesCommonX64}]\Microsoft Shared\Office16\MSOXMLED.EXE" /verb edit "%1"</appv:CommandLine>
+						</appv:ShellCommand>
+						<appv:ShellCommand>
+							<appv:ApplicationId>shared</appv:ApplicationId>
+							<appv:Name>open</appv:Name>
+							<appv:CommandLine>"[{ProgramFilesCommonX64}]\Microsoft Shared\Office16\MSOXMLED.EXE" /verb open "%1"</appv:CommandLine>
+							<appv:DdeExec>
+								<appv:DdeCommand/>
+								<appv:Topic/>
+							</appv:DdeExec>
+						</appv:ShellCommand>
+					</appv:ShellCommands>
+				</appv:ProgId>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.thmx</appv:Name>
+				</appv:FileExtension>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.uxdc</appv:Name>
+					<appv:ProgId>UXDCFILE</appv:ProgId>
+				</appv:FileExtension>
+				<appv:ProgId>
+					<appv:Name>UXDCFILE</appv:Name>
+					<appv:DefaultIcon>[{ProgramFilesCommonX64}]\Microsoft Shared\OFFICE16\MSORES.DLL,-560</appv:DefaultIcon>
+				</appv:ProgId>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.vdw</appv:Name>
+					<appv:PreviewHandler>
+						<appv:ClassId>{21E17C2F-AD3A-4b89-841F-09CFE02D16B7}</appv:ClassId>
+					</appv:PreviewHandler>
+				</appv:FileExtension>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.vdx</appv:Name>
+					<appv:PreviewHandler>
+						<appv:ClassId>{21E17C2F-AD3A-4b89-841F-09CFE02D16B7}</appv:ClassId>
+					</appv:PreviewHandler>
+				</appv:FileExtension>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.vsd</appv:Name>
+					<appv:Pre

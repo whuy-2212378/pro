@@ -1,0 +1,83 @@
+pv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.vssm</appv:Name>
+				</appv:FileExtension>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.vssx</appv:Name>
+				</appv:FileExtension>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.vst</appv:Name>
+					<appv:PreviewHandler>
+						<appv:ClassId>{21E17C2F-AD3A-4b89-841F-09CFE02D16B7}</appv:ClassId>
+					</appv:PreviewHandler>
+				</appv:FileExtension>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.vstm</appv:Name>
+					<appv:PreviewHandler>
+						<appv:ClassId>{21E17C2F-AD3A-4b89-841F-09CFE02D16B7}</appv:ClassId>
+					</appv:PreviewHandler>
+				</appv:FileExtension>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.vstx</appv:Name>
+					<appv:PreviewHandler>
+						<appv:ClassId>{21E17C2F-AD3A-4b89-841F-09CFE02D16B7}</appv:ClassId>
+					</appv:PreviewHandler>
+				</appv:FileExtension>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.vsx</appv:Name>
+				</appv:FileExtension>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.vtx</appv:Name>
+					<appv:PreviewHandler>
+						<appv:ClassId>{21E17C2F-AD3A-4b89-841F-09CFE02D16B7}</appv:ClassId>
+					</appv:PreviewHandler>
+				</appv:FileExtension>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.xevgenxml</appv:Name>
+					<appv:ProgId>XEV.GenericApp</appv:ProgId>
+				</appv:FileExtension>
+				<appv:ProgId>
+					<appv:Name>XEV.GenericApp</appv:Name>
+					<appv:EditFlags>1</appv:EditFlags>
+				</appv:ProgId>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:FileTypeAssociation>
+				<appv:FileExtension>
+					<appv:Name>.xlam</appv:Name>
+				</appv:FileExtension>
+			</appv:FileTypeAssociation>
+		</appv:Extension>
+		<appv:Extension Category="AppV.FileTypeAssociation">
+			<appv:F
